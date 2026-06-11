@@ -1,22 +1,4 @@
-# Welcome to Conductor
 
-This is the starter project for Conductor, a macOS app for running multiple coding agents in parallel in isolated git worktree workspaces.
-
-The app is intentionally tiny: a dependency-free `index.html` file plus a few static assets in `public/` — open it directly, no build or dev server needed. It also ships an optional Vercel Edge function (`api/meddpicc.js`) that renders a dynamic MEDDPICC image for Sigma; that part uses `npm install` and `@vercel/og` (see [Dynamic MEDDPICC Image](#dynamic-meddpicc-image-for-sigma)).
-
-## How Conductor Uses This Project
-
-Conductor creates each workspace as its own git worktree and branch. The checked-in `.conductor/settings.toml` tells Conductor how to prepare and run this starter app:
-
-```toml
-"$schema" = "https://conductor.build/schemas/settings.repo.schema.json"
-
-[scripts]
-setup = "true"
-run = "open index.html"
-```
-
-When you create a workspace, setup succeeds immediately. When you click Run on macOS, Conductor opens the HTML file in your default browser.
 
 ## Local Development
 
